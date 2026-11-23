@@ -1,173 +1,100 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Abhishek Verma | AI Engineer, RL Environments and LLM Evaluation</title>
-<meta name="description" content="Abhishek Verma is an AI Engineer in Gurugram, India. He builds RL environments and LLM evaluation pipelines for coding agents, and has merged open source fixes in TransformerLens, SAELens, nnsight, delphi and tox.">
-<meta name="author" content="Abhishek Verma">
-<meta name="keywords" content="Abhishek Verma, AI Engineer, Backend Developer, RL environments, LLM evaluation, REST API, FastAPI, API integration, reinforcement learning, SWE-bench, open source, Python, Docker, AWS, Redis, PostgreSQL, TransformerLens, SAELens, Gymnasium, PettingZoo, Minigrid, pytest, pluggy, filelock, Gurugram">
-<link rel="canonical" href="https://abhishekcpp007.github.io/">
-<meta name="robots" content="index, follow">
-<meta name="google-site-verification" content="s-cOhSr43MuHsZpBq8Mt10VVl8SUnAKslSo9slNo3R4" />
-<meta property="og:type" content="profile">
-<meta property="og:title" content="Abhishek Verma | AI Engineer">
-<meta property="og:description" content="I build the RL environments and grading pipelines that train and evaluate LLM coding agents. Open source contributor to TransformerLens, SAELens, nnsight, delphi and tox.">
-<meta property="og:url" content="https://abhishekcpp007.github.io/">
-<meta property="og:image" content="https://github.com/abhishekcpp007.png">
-<meta property="profile:first_name" content="Abhishek">
-<meta property="profile:last_name" content="Verma">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Abhishek Verma | AI Engineer">
-<meta name="twitter:description" content="RL environments, LLM evaluation and open source fixes in interpretability and eval libraries.">
-<link rel="icon" href="https://github.com/abhishekcpp007.png">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Abhishek Verma",
-  "alternateName": "abhishekcpp007",
-  "jobTitle": "AI Engineer",
-  "description": "AI Engineer building RL environments and LLM evaluation pipelines for coding agents.",
-  "url": "https://abhishekcpp007.github.io/",
-  "image": "https://github.com/abhishekcpp007.png",
-  "address": {"@type": "PostalAddress", "addressLocality": "Gurugram", "addressRegion": "Haryana", "addressCountry": "IN"},
-  "alumniOf": {"@type": "CollegeOrUniversity", "name": "Dr. A.P.J. Abdul Kalam Technical University"},
-  "knowsAbout": ["Reinforcement learning environments", "LLM evaluation", "LLM-as-judge", "SWE-bench", "Python", "Docker", "AWS", "Mechanistic interpretability"],
-  "sameAs": [
-    "https://github.com/abhishekcpp007",
-    "https://www.linkedin.com/in/abhisekverma007/",
-    "https://leetcode.com/u/akvikramaditya007cppcoder/"
-  ]
-}
-</script>
-<style>
-:root{--bg:#fbfaf7;--fg:#1d1d1b;--muted:#5d5b55;--line:#e4e1d9;--accent:#1f5f8b;--chip:#efece4;--ok:#1d7a46;--wait:#8a6a12}
-@media (prefers-color-scheme:dark){:root{--bg:#141413;--fg:#ecebe6;--muted:#a5a39b;--line:#2c2b28;--accent:#7fb6dc;--chip:#22211f;--ok:#5cc58b;--wait:#d9b55a}}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
-main{max-width:860px;margin:0 auto;padding:40px 16px 64px}
-header{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
-header img{width:88px;height:88px;border-radius:50%;border:1px solid var(--line)}
-h1{font-size:2rem;margin:0;line-height:1.2}
-.tag{color:var(--muted);margin:4px 0 0}
-h2{font-size:1.2rem;margin:40px 0 12px;padding-bottom:6px;border-bottom:1px solid var(--line)}
-a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
-.links{display:flex;gap:14px;flex-wrap:wrap;margin-top:10px;font-size:.95rem}
-table{width:100%;border-collapse:collapse;font-size:.94rem}
-th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}
-th{color:var(--muted);font-weight:600}
-.s{font-weight:600;white-space:nowrap}.m{color:var(--ok)}.o{color:var(--wait)}
-.table-wrap{overflow-x:auto}
-ul{padding-left:20px}li{margin:6px 0}
-.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0}
-.chips li{background:var(--chip);border-radius:6px;padding:3px 10px;margin:0;font-size:.9rem}
-footer{margin-top:48px;color:var(--muted);font-size:.85rem}
-</style>
-</head>
-<body>
-<main>
-<header>
-  <img src="https://github.com/abhishekcpp007.png" alt="Abhishek Verma" width="88" height="88">
-  <div>
-    <h1>Abhishek Verma</h1>
-    <p class="tag">AI Engineer · RL environments and LLM evaluation · Gurugram, India</p>
-    <nav class="links" aria-label="Profiles">
-      <a href="https://github.com/abhishekcpp007" rel="me">GitHub</a>
-      <a href="https://www.linkedin.com/in/abhisekverma007/" rel="me">LinkedIn</a>
-      <a href="https://leetcode.com/u/akvikramaditya007cppcoder/" rel="me">LeetCode</a>
-    </nav>
-  </div>
-</header>
-
-<section>
-  <h2>About</h2>
-  <p>I build the environments that LLM coding agents train and get graded in. My day job is turning real merged GitHub pull requests into reproducible Docker tasks with hidden tests, then checking that agents actually solve them instead of gaming the grader. I've shipped 2,000+ of these environments and 2,000+ agent trajectories for SFT and RL post-training.</p>
-  <p>Outside work I read the source of the eval and interpretability libraries I use, find bugs nobody has reported yet, and send fixes with regression tests. I'm open to AI engineer, LLM evaluation and Python backend roles, remote or with relocation.</p>
-</section>
-
-<section>
-  <h2>Open source contributions</h2>
-  <div class="table-wrap">
-  <table>
-    <thead><tr><th>Project</th><th>Pull request</th><th>What I fixed</th><th>Status</th></tr></thead>
-    <tbody>
-      <tr><td>virtualenv</td><td><a href="https://github.com/pypa/virtualenv/pull/3514">#3514</a></td><td>The csh activator left <code>PYTHONHOME</code> set, so the activated interpreter could not start at all.</td><td class="s m">Merged</td></tr>
-      <tr><td>tox-uv</td><td><a href="https://github.com/tox-dev/tox-uv/pull/418">#418</a></td><td>Changing <code>system_site_packages</code> never recreated the environment, so the setting had no effect either way.</td><td class="s m">Merged</td></tr>
-      <tr><td>TransformerLens</td><td><a href="https://github.com/TransformerLensOrg/TransformerLens/pull/1965">#1965</a></td><td>Eval helpers hardcoded <code>"cuda"</code>, so they crashed on CPU and Apple MPS machines.</td><td class="s m">Merged</td></tr>
-      <tr><td>SAELens</td><td><a href="https://github.com/decoderesearch/SAELens/pull/776">#776</a></td><td>Unseeded calls to <code>random_firing_probabilities</code> returned identical values every time.</td><td class="s m">Merged</td></tr>
-      <tr><td>nnsight</td><td><a href="https://github.com/ndif-team/nnsight/pull/800">#800</a></td><td>Batched <code>.skip()</code> lost the output's container type, breaking namedtuple and ModelOutput results.</td><td class="s m">Merged</td></tr>
-      <tr><td>EleutherAI delphi</td><td><a href="https://github.com/EleutherAI/delphi/pull/192">#192</a></td><td><code>split_quantiles</code> dropped the remainder, so small requests scored a latent on zero examples.</td><td class="s m">Merged</td></tr>
-      <tr><td>tox</td><td><a href="https://github.com/tox-dev/tox/pull/4371">#4371</a></td><td>A <code>re.VERBOSE</code> regex dropped a literal space, so commented-out PEP 723 lines were read as live metadata.</td><td class="s m">Merged</td></tr>
-      <tr><td>pyproject-api</td><td><a href="https://github.com/tox-dev/pyproject-api/pull/354">#354</a></td><td><code>ensure_empty_dir</code> followed symlinks: a dangling link raised, and a link to a directory emptied its target.</td><td class="s m">Merged</td></tr>
-      <tr><td>filelock</td><td><a href="https://github.com/tox-dev/filelock/pull/908">#908</a></td><td>Read-write locks took <code>blocking=0</code> as blocking and waited the full timeout.</td><td class="s m">Merged</td></tr>
-      <tr><td>platformdirs</td><td><a href="https://github.com/tox-dev/platformdirs/pull/686">#686</a></td><td>Media and fonts functions couldn't take <code>use_site_for_root</code> like their properties.</td><td class="s m">Merged</td></tr>
-      <tr><td>TransformerLens</td><td><a href="https://github.com/TransformerLensOrg/TransformerLens/pull/1976">#1976</a></td><td><code>stack_head_results</code> silently returned the wrong residual stream for a negative layer.</td><td class="s m">Merged</td></tr>
-      <tr><td>pytest-randomly</td><td><a href="https://github.com/pytest-dev/pytest-randomly/pull/755">#755</a></td><td>With xdist, <code>--randomly-seed=last --cache-clear</code> gave every worker its own seed and crashed collection.</td><td class="s m">Merged</td></tr>
-      <tr><td>TransformerLens</td><td><a href="https://github.com/TransformerLensOrg/TransformerLens/pull/2012">#2012</a></td><td><code>sample_logits</code> checked <code>top_k</code> and <code>top_p</code> only in the sampling branch, so greedy calls accepted any value.</td><td class="s m">Merged</td></tr>
-      <tr><td>more-itertools</td><td><a href="https://github.com/more-itertools/more-itertools/pull/1346">#1346</a></td><td>Type stubs for <code>concurrent_tee</code> and <code>serialize</code> disagreed with the runtime code.</td><td class="s m">Merged</td></tr>
-      <tr><td>mdit-py-plugins</td><td><a href="https://github.com/executablebooks/mdit-py-plugins/pull/172">#172</a></td><td>A tab after <code>[ ]</code> counted as a task but dropped the checkbox, and <code>label_after</code> leaked raw <code>id=</code> text into the page.</td><td class="s m">Merged</td></tr>
-      <tr><td>flake8-bugbear</td><td><a href="https://github.com/PyCQA/flake8-bugbear/pull/633">#633</a></td><td>B021 (f-string used as a docstring) never ran on <code>async def</code>, so those were silently missed.</td><td class="s m">Merged</td></tr>
-      <tr><td>wcmatch</td><td><a href="https://github.com/facelessuser/wcmatch/pull/280">#280</a></td><td>With <code>MINUSNEGATE</code>, <code>-~/*.py</code> never expanded the tilde and excluded nothing.</td><td class="s m">Merged</td></tr>
-      <tr><td>hist</td><td><a href="https://github.com/scikit-hep/hist/pull/766">#766</a></td><td><code>ChunkedHist.to_hist()</code> labelled category axes with their name, so adding it to its source failed.</td><td class="s m">Merged</td></tr>
-      <tr><td>bracex</td><td><a href="https://github.com/facelessuser/bracex/pull/64">#64</a></td><td>Ranges whose span overflows int64 were expanded, where Bash 5.3 keeps them literal.</td><td class="s m">Merged</td></tr>
-      <tr><td>parse</td><td><a href="https://github.com/r1chardj0n3s/parse/pull/286">#286</a></td><td>The <code>e</code> and <code>g</code> types rejected <code>+nan</code> and <code> inf</code>, which <code>str.format()</code> itself writes.</td><td class="s m">Merged</td></tr>
-      <tr><td>decaylanguage</td><td><a href="https://github.com/scikit-hep/decaylanguage/pull/650">#650</a></td><td><code>DescriptorFormat</code> saved the config when built, so nested <code>with</code> blocks restored the wrong format on exit.</td><td class="s m">Merged</td></tr>
-      <tr><td>backrefs</td><td><a href="https://github.com/facelessuser/backrefs/pull/220">#220</a></td><td>A null escape at the end of a replace template raised <code>PatternError</code> where <code>re</code> returns <code>\x00</code>.</td><td class="s m">Merged</td></tr>
-      <tr><td>nox</td><td><a href="https://github.com/wntrblm/nox/pull/1234">#1234</a></td><td><code>nox --report</code> crashed on a <code>Path</code> parametrize value and left the report file cut off.</td><td class="s m">Merged</td></tr>
-      <tr><td>pymdown-extensions</td><td><a href="https://github.com/facelessuser/pymdown-extensions/pull/3052">#3052</a></td><td>Keys swallowed escaped backslashes in quoted keys, so only the last escaped character survived.</td><td class="s m">Merged</td></tr>
-      <tr><td>OpenEnv</td><td><a href="https://github.com/openenv/OpenEnv/pull/1631">#1631</a></td><td>The FinQA reward cut <code>\boxed{}</code> answers at the first <code>}</code>, so a correct answer with <code>\text{}</code> inside scored 0.</td><td class="s m">Merged</td></tr>
-      <tr><td>tox</td><td><a href="https://github.com/tox-dev/tox/pull/4393">#4393</a></td><td>Changing <code>system_site_packages</code> on an existing environment did nothing, so it kept the old value until <code>tox -r</code>.</td><td class="s m">Merged</td></tr>
-      <tr><td>sphinx-autodoc-typehints</td><td><a href="https://github.com/tox-dev/sphinx-autodoc-typehints/pull/1124">#1124</a></td><td>A parameter ending in an underscore, like <code>lambda_</code>, lost the type its docstring gave it.</td><td class="s m">Merged</td></tr>
-      <tr><td>sphinx-argparse-cli</td><td><a href="https://github.com/tox-dev/sphinx-argparse-cli/pull/405">#405</a></td><td>Help that already used <code>%(default)s</code> got a second <code>(default: ...)</code> appended.</td><td class="s m">Merged</td></tr>
-      <tr><td>pipdeptree</td><td><a href="https://github.com/tox-dev/pipdeptree/pull/882">#882</a></td><td>With <code>--reverse</code> and <code>--depth</code>, Graphviz output put missing requirements at the wrong depth, unlike the text tree.</td><td class="s m">Merged</td></tr>
-      <tr><td>sqlacodegen</td><td><a href="https://github.com/agronholm/sqlacodegen/pull/491">#491</a></td><td>A column named <code>registry</code> wasn't renamed like <code>metadata</code>, so generated code warned on import.</td><td class="s m">Merged</td></tr>
-      <tr><td>exceptiongroup</td><td><a href="https://github.com/agronholm/exceptiongroup/pull/169">#169</a></td><td><code>subgroup()</code> and <code>split()</code> didn't check what <code>derive()</code> returned, so a broken override got an <code>AttributeError</code> or no error at all.</td><td class="s m">Merged</td></tr>
-      <tr><td>exceptiongroup</td><td><a href="https://github.com/agronholm/exceptiongroup/pull/170">#170</a></td><td>A class that isn't an exception type, like <code>bool</code>, was used as a predicate and quietly matched everything.</td><td class="s m">Merged</td></tr>
-    </tbody>
-  </table>
-  </div>
-</section>
-
-<section>
-  <h2>Gauntlet: leak-free RL environments from fresh GitHub PRs</h2>
-  <p>My main open source project. It mines PRs merged after a model's training cutoff, rebuilds each repo at the base commit in Docker, and grades agents the way SWE-bench style benchmarks do. Then it tries hard to cheat its own grader.</p>
-  <ul>
-    <li><a href="https://github.com/abhishekcpp007/gauntlet-harness">gauntlet-harness</a>: PR mining, F2P/P2P test classification, a leak scan, rubric judging, a Gymnasium env and exports for SWE-bench, SFT, GRPO and DPO</li>
-    <li><a href="https://github.com/abhishekcpp007/gauntlet-cheatcatcher">gauntlet-cheatcatcher</a>: reward-hacking detectors for coding agents</li>
-    <li><a href="https://github.com/abhishekcpp007/gauntlet-repo2env">gauntlet-repo2env</a>: turns a repo into Docker env images and SWE-style tasks</li>
-    <li><a href="https://github.com/abhishekcpp007/gauntlet-sandbox">gauntlet-sandbox</a> and <a href="https://github.com/abhishekcpp007/gauntlet-timemachine">gauntlet-timemachine</a>: record, replay and diff agent trajectories</li>
-    <li><a href="https://github.com/abhishekcpp007/gauntlet-arena">gauntlet-arena</a>: a FastAPI app where a human and an AI agent race on the same task</li>
-  </ul>
-</section>
-
-<section>
-  <h2>Backend work: a policy and claims REST API</h2>
-  <p><a href="https://github.com/abhishekcpp007/policy-claims-api">policy-claims-api</a> is an insurance back office built with FastAPI, PostgreSQL and Redis. Agents write policies and file claims, assessors decide them, admins see everything.</p>
-  <ul>
-    <li>JWT authentication with three roles. A record the caller cannot read returns 404 rather than 403, so the API never confirms that someone else's policy exists, and the role is re-checked against the database row on every request instead of being trusted from the token.</li>
-    <li>The money rules are the point: approved claims cannot add up past the sum insured even when each one is individually valid, a rejection frees its cover again, and a claim cannot be decided twice. Amounts are stored in paise as integers, never floats.</li>
-    <li>Claim filing takes an <code>Idempotency-Key</code>, so a retried request returns the claim it already created and two racing retries resolve to one. Redis caches reads and degrades to a cache miss when it is down rather than failing the request.</li>
-    <li>35 tests at 93% line coverage, running on SQLite so CI needs no services. GitHub Actions runs ruff, the suite, and a job that builds the image, boots the container and curls the health endpoint.</li>
-  </ul>
-</section>
-
-<section>
-  <h2>Experience</h2>
-  <ul>
-    <li><strong>Ethara AI</strong> (via Quess Corp), Full Stack Developer, RL Environments and Evaluation, 2026 to now</li>
-    <li><strong>NavAdr Technologies</strong>, Software Engineer (Data), 2024 to 2026. Python ETL into Snowflake on AWS</li>
-  </ul>
-</section>
-
-<section>
-  <h2>Skills</h2>
-  <ul class="chips">
-    <li>Python</li><li>Docker</li><li>AWS</li><li>PyTest</li><li>LLM-as-judge</li><li>RL environments</li><li>SWE-bench</li><li>Terminal-Bench / Harbor</li><li>Hugging Face</li><li>PyTorch</li><li>FastAPI</li><li>SQL</li><li>Snowflake</li><li>GitHub Actions</li>
-  </ul>
-</section>
-
-<footer>© 2026 Abhishek Verma · Gurugram, India</footer>
-</main>
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- prettier-ignore -->
+    <title>Abhishek Verma | AI Engineer, RL Environments and LLM Evaluation</title>
+    <meta
+      name="description"
+      content="Abhishek Verma is an AI Engineer in Gurugram, India, building RL environments and evaluation harnesses for AI coding agents. Author of Gauntlet, an open source proving ground for coding agents."
+    />
+    <meta name="author" content="Abhishek Verma" />
+    <meta
+      name="keywords"
+      content="Abhishek Verma, AI Engineer, RL environments, LLM evaluation, eval harness, reward hacking, coding agents, SWE-bench, Terminal-Bench, Multi-SWE-bench, Gauntlet, open source, Python, PyTest, Docker, AWS, Snowflake, Gurugram"
+    />
+    <link rel="canonical" href="https://abhishekcpp007.github.io/" />
+    <meta name="robots" content="index, follow" />
+    <meta
+      name="google-site-verification"
+      content="s-cOhSr43MuHsZpBq8Mt10VVl8SUnAKslSo9slNo3R4"
+    />
+    <meta name="theme-color" content="#E8E3FF" />
+    <meta property="og:type" content="profile" />
+    <meta property="og:title" content="Abhishek Verma | AI Engineer" />
+    <meta
+      property="og:description"
+      content="I build the test environments that AI coding agents are trained and graded in. Author of Gauntlet, an open source proving ground for coding agents."
+    />
+    <meta property="og:url" content="https://abhishekcpp007.github.io/" />
+    <meta property="og:image" content="https://github.com/abhishekcpp007.png" />
+    <meta property="profile:first_name" content="Abhishek" />
+    <meta property="profile:last_name" content="Verma" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Abhishek Verma | AI Engineer" />
+    <meta
+      name="twitter:description"
+      content="RL environments, LLM evaluation harnesses and open source fixes."
+    />
+    <link rel="icon" href="https://github.com/abhishekcpp007.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&amp;family=Space+Mono:wght@400;700&amp;display=swap"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Abhishek Verma",
+        "alternateName": "abhishekcpp007",
+        "jobTitle": "AI Engineer",
+        "description": "AI Engineer building RL environments and LLM evaluation pipelines for coding agents.",
+        "url": "https://abhishekcpp007.github.io/",
+        "image": "https://github.com/abhishekcpp007.png",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Gurugram",
+          "addressRegion": "Haryana",
+          "addressCountry": "IN"
+        },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Dr. A.P.J. Abdul Kalam Technical University"
+        },
+        "knowsAbout": [
+          "Reinforcement learning environments",
+          "LLM evaluation",
+          "Evaluation harnesses",
+          "Reward hacking detection",
+          "Python",
+          "PyTest",
+          "Docker",
+          "AWS"
+        ],
+        "sameAs": [
+          "https://github.com/abhishekcpp007",
+          "https://www.linkedin.com/in/abhisekverma007/",
+          "https://leetcode.com/u/akvikramaditya007cppcoder/"
+        ]
+      }
+    </script>
+    <noscript>
+      <style>
+        .pr[hidden] {
+          display: grid !important;
+        }
+        .filters,
+        .more {
+          display: none;
+        }
+      </style>
+    </noscript>
+  </head>
+  <body>
+    <div id="root"><!--app-html--></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
 </html>
