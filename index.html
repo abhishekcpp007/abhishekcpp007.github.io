@@ -82,8 +82,23 @@ footer{margin-top:48px;color:var(--muted);font-size:.85rem}
 
 <section>
   <h2>About</h2>
-  <p>I build the environments that LLM coding agents train and get graded in. My day job is turning real merged GitHub pull requests into reproducible Docker tasks with hidden tests, then checking that agents actually solve them instead of gaming the grader. I've shipped 2,000+ of these environments and 2,000+ agent trajectories for SFT and RL post-training.</p>
-  <p>Outside work I read the source of the eval and interpretability libraries I use, find bugs nobody has reported yet, and send fixes with regression tests. I'm open to AI engineer, LLM evaluation and Python backend roles, remote or with relocation.</p>
+  <p>I'm an agent harness engineer. I build the systems that put AI coding agents to the test. They give an agent a real coding task, run it in an isolated Docker container, and check whether it truly solved the problem or just tricked the grader.</p>
+  <ul>
+    <li><strong>Ethara AI (via Quess Corp):</strong> I developed pipelines that rebuild real GitHub projects in Docker, give agents multi-step tasks and grade their code with hidden tests.</li>
+    <li><strong>NavAdr Technologies:</strong> I built REST APIs with Python and FastAPI, and data pipelines on AWS.</li>
+    <li><strong><a href="https://github.com/abhishekcpp007/gauntlet-harness">Gauntlet-Harness</a>, my main project:</strong> it turns merged pull requests into coding tests for AI agents. On 25 tasks from 13 repositories, every reference solution passed and all 225 cheating attempts scored zero.</li>
+  </ul>
+  <p>I also fix bugs in popular open-source Python projects. Here are 7 of my merged pull requests:</p>
+  <ul>
+    <li><a href="https://github.com/pypa/virtualenv/pull/3514">virtualenv #3514</a>: fixed a leftover setting that could stop Python from starting in csh</li>
+    <li><a href="https://github.com/more-itertools/more-itertools/pull/1346">more-itertools #1346</a>: corrected type hints that didn't match the real code</li>
+    <li><a href="https://github.com/tox-dev/tox/pull/4371">tox #4371</a>: stopped commented-out lines from being read as real settings</li>
+    <li><a href="https://github.com/agronholm/sqlacodegen/pull/491">sqlacodegen #491</a>: fixed a warning caused by database columns named <code>registry</code></li>
+    <li><a href="https://github.com/r1chardj0n3s/parse/pull/286">parse #286</a>: made it accept signed <code>nan</code> and space-padded <code>inf</code> values</li>
+    <li><a href="https://github.com/wntrblm/nox/pull/1234">nox #1234</a>: fixed a crash when saving reports that contain file paths</li>
+    <li><a href="https://github.com/PyCQA/flake8-bugbear/pull/633">flake8-bugbear #633</a>: made a docstring check work on async functions too</li>
+  </ul>
+  <p>I'm looking for agent harness, LLM evaluation and Python backend roles, remote or with relocation. I can join immediately.</p>
 </section>
 
 <section>
