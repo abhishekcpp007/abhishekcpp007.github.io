@@ -119,17 +119,6 @@ footer{margin-top:48px;color:var(--muted);font-size:.85rem}
 </section>
 
 <section>
-  <h2>Backend work: a policy and claims REST API</h2>
-  <p><a href="https://github.com/abhishekcpp007/policy-claims-api">policy-claims-api</a> is an insurance back office built with FastAPI, PostgreSQL and Redis. Agents write policies and file claims, assessors decide them, admins see everything.</p>
-  <ul>
-    <li>JWT authentication with three roles. A record the caller cannot read returns 404 rather than 403, so the API never confirms that someone else's policy exists, and the role is re-checked against the database row on every request instead of being trusted from the token.</li>
-    <li>The money rules are the point: approved claims cannot add up past the sum insured even when each one is individually valid, a rejection frees its cover again, and a claim cannot be decided twice. Amounts are stored in paise as integers, never floats.</li>
-    <li>Claim filing takes an <code>Idempotency-Key</code>, so a retried request returns the claim it already created and two racing retries resolve to one. Redis caches reads and degrades to a cache miss when it is down rather than failing the request.</li>
-    <li>35 tests at 93% line coverage, running on SQLite so CI needs no services. GitHub Actions runs ruff, the suite, and a job that builds the image, boots the container and curls the health endpoint.</li>
-  </ul>
-</section>
-
-<section>
   <h2>Experience</h2>
   <h3>Quess Corp Limited</h3>
   <p class="role">Software Engineer, Agentic Harness Development &amp; Evaluation · Jan 2026 to Nov 2026 · Gurugram, India</p>
@@ -145,15 +134,14 @@ footer{margin-top:48px;color:var(--muted);font-size:.85rem}
   <ul>
     <li>Developed REST APIs using Python and FastAPI, with role-based access control.</li>
     <li>Profiled slow analytical SQL in PostgreSQL and rewrote joins and filters to reduce query times.</li>
-    <li>Built Python ETL scripts for data validation, transformation and scheduled ingestion on AWS S3, Glue and Lambda.</li>
+    <li>Built Python ETL scripts for data validation, transformation and scheduled ingestion on AWS S3.</li>
   </ul>
-  <p><strong>GlobalLogic</strong>, Associate Analyst, 2024 to 2025. CI/CD with Docker and GitHub Actions on AWS</p>
 </section>
 
 <section>
   <h2>Skills</h2>
   <ul class="chips">
-    <li>Python</li><li>Docker</li><li>AWS</li><li>PyTest</li><li>LLM-as-judge</li><li>RL environments</li><li>SWE-bench</li><li>Terminal-Bench / Harbor</li><li>Hugging Face</li><li>PyTorch</li><li>FastAPI</li><li>SQL</li><li>Snowflake</li><li>GitHub Actions</li>
+    <li>Python</li><li>Docker</li><li>AWS</li><li>PyTest</li><li>LLM-as-judge</li><li>RL environments</li><li>SWE-bench</li><li>Terminal-Bench / Harbor</li><li>Hugging Face</li><li>FastAPI</li><li>SQL</li><li>Snowflake</li><li>GitHub Actions</li>
   </ul>
 </section>
 
