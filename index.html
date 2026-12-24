@@ -112,6 +112,7 @@ footer{margin-top:48px;color:var(--muted);font-size:.85rem}
   <ul>
     <li>One FastAPI server streams every reply to a terminal UI and a web UI. It runs Claude or any OpenAI-style model, including local ones through Ollama.</li>
     <li>Each shell command is parsed and checked against permission rules, then run inside a macOS or Linux sandbox.</li>
+    <li>I work on Windows, so I'm porting it there too. My build runs natively through Git Bash. Windows has no built-in sandbox for this, so it asks for approval before commands that change files.</li>
     <li>Built-in RAG search over docs, code and past chats, with an evaluator that scores how well it retrieves.</li>
     <li>Passed 11/11 stress checks across reconnect, abort and crash-recovery rounds, including 200 dropped event streams with no stuck readers or leaked file handles.</li>
   </ul>
